@@ -91,7 +91,7 @@ Differentiate a second time to obtain
 
 ```math
 \begin{aligned}
-[h,P'']&=[P,h'']+2[P',h'],\\
+\left[h,P''\right]&=[P,h'']+2[P',h'],\\
 PP''P&=-2P(P')^2P,\\
 QP''Q&=2Q(P')^2Q .
 \end{aligned}
@@ -109,7 +109,7 @@ Take the off-diagonal solution $`[h,X]=P'`$ from [the transport estimate](transp
 
 ```math
 \begin{aligned}
-[h,X']&=P''-[h',X],\\
+\left[h,X'\right]&=P''-[h',X],\\
 PX'P&=-P'XP-PXP'.
 \end{aligned}
 ```

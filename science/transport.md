@@ -158,8 +158,8 @@ Differentiate the commutator equation and expand
 
 ```math
 \begin{aligned}
-[h,X']&=P''-[h',X],\\
-[h',X]&=D(hX)+h(DX)-(XD)h-(Xh)D.
+\left[h,X'\right]&=P''-[h',X],\\
+\left[h',X\right]&=D(hX)+h(DX)-(XD)h-(Xh)D.
 \end{aligned}
 ```
 

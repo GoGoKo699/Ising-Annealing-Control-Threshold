@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'c39bf9bd2ad415a15661a904a39a3602931a6591'
+      CAPTURE_REVISION: '5f8934eabf5d7bc0d19048d945ae0b4a0ab854e5'
       PROOF_PAGE: 'science/linear-time.md'
     steps:
       - name: Check out validation helper source

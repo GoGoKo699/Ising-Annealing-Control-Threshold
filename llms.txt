@@ -1,0 +1,27 @@
+# Ising annealing control threshold
+
+> A pin at one end selects a unique final orientation. The ratio of simultaneously available transverse fields determines whether the other end can reliably follow it.
+
+## Start with the scientific question
+
+- [Overview](README.md) gives the threshold and a numerical illustration.
+- [Proof map](science/README.md) explains how the arguments connect.
+- [Definitions and full statements](science/model.md) fix the quantifiers. The worst case ranges over deterministic bonds in [1,2]. The time problem includes rescaled derivative and energy-scale conditions.
+
+## Find a proof
+
+- [Modes](science/modes.md) derives the odd observable path, the physical gap, and the two readout inequalities.
+- [Continuous paths](science/gap.md) proves the uniform crossover and gives a field front that uses only the interval.
+- [Necessary time](science/obstruction.md) follows the last spin and tests the reversed bond order.
+- [Exponential upper bound](science/transport.md) controls projector derivatives by relative coupling changes.
+- [Linear time](science/linear-time.md) proves whole-string success with calibrated amplitudes and a smooth clock.
+- [Dimer reduction](science/contraction.md) keeps the optimum while changing the annealing problem.
+
+## Study or reproduce
+
+- [Learning map](learning/MILESTONES.md) links 30 questions to their prerequisites and proofs.
+- [Bridge](learning/BRIDGE.md) connects the lecture notes to this chain.
+- [Verification](verification/README.md) describes the independent spin calculations and finite examples. Run python3 verification/verify.py from the root.
+- [Attribution](references/RELATED_WORK.md) and [BibTeX](references/references.bib) distinguish the contribution from prior work on disorder, balancing and time allocation.
+
+The gap law alone does not imply a time lower bound. Preserve the separate smooth-control assumptions. Below two the time exponent is matched, with a polynomial factor remaining. A uniform bound on every spin together is stronger than a small defect density. There is no computational speedup claim.

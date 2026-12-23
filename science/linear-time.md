@@ -114,7 +114,7 @@ PX'P&=-P'XP-PXP'.
 \end{aligned}
 ```
 
-The same second identity holds with $`Q`$ in place of $`P`$. Dividing the off-diagonal blocks by the gap and bounding the diagonal blocks by $`4\|P'\|\|X\|_F`$ yields
+The other diagonal block is $`QX'Q=P'XQ+QXP'`$ because $`Q'=-P'`$. Dividing the off-diagonal blocks by the gap and bounding the diagonal blocks by $`4\|P'\|\|X\|_F`$ yields
 
 ```math
 \|X'\|_F\lesssim\sqrt n

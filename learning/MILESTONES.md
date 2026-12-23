@@ -10,73 +10,73 @@ The first twelve milestones build the observable path and connect it to two kind
 
 Compare the energy of an aligned chain, a reversed chain and a string with one wall. The pin resolves the two aligned orientations.
 
-Starting point · [Control problem](../science/model.md) · Notes `2
+Starting point · [Control problem](../science/model.md) · Notes, section 2
 
 ### M02 · What can the controller change?
 
 Separate the fixed spatial bond pattern from the common multiplier and the individually driven transverse fields. Identify the two endpoint states.
 
-Builds on M01 · [Control problem](../science/model.md) · Notes `2
+Builds on M01 · [Control problem](../science/model.md) · Notes, section 2
 
 ### M03 · Why constrain a ratio?
 
 Read the pairwise field inequalities even when all fields vanish. A common energy rescaling does not improve the available contrast.
 
-Builds on M02 · [Control problem](../science/model.md) · Notes `2
+Builds on M02 · [Control problem](../science/model.md) · Notes, section 2
 
 ### M04 · Why introduce strings of Pauli matrices?
 
 Multiply the one-spin strings first. Then locate the one anticommuting factor that survives between strings on different sites.
 
-Builds on M01 · [Mode reduction](../science/modes.md) · Notes `1
+Builds on M01 · [Mode reduction](../science/modes.md) · Notes, section 1
 
 ### M05 · How does locality reappear?
 
 Cancel identical string tails to recover the pin, the transverse fields and the bonds as neighboring pairs. Track the minus sign on the odd string.
 
-Builds on M04 · [Mode reduction](../science/modes.md) · Notes ``1–2
+Builds on M04 · [Mode reduction](../science/modes.md) · Notes, sections 1–2
 
 ### M06 · Where does the extra coordinate go?
 
 Pair the odd and even coordinates by a singular value decomposition. Count all independent signs to see why the extra zero direction adds no spin degeneracy.
 
-Builds on M05 · [Mode reduction](../science/modes.md) · Notes ``6.1–6.2
+Builds on M05 · [Mode reduction](../science/modes.md) · Notes, sections 6.1–6.2
 
 ### M07 · Which gap is physical?
 
 Recover twice the smallest row singular value. Check the factor of two on a single spin in crossed fields.
 
-Builds on M06 · [Mode reduction](../science/modes.md) · Notes `3.1.1
+Builds on M06 · [Mode reduction](../science/modes.md) · Notes, section 3.1.1
 
 ### M08 · Which direction is stable?
 
 Solve one transpose equation in both directions. A product of multipliers describes the amplification of residuals over an interval.
 
-Builds on M07 · [Gap proof](../science/gap.md) · Notes `6.2
+Builds on M07 · [Gap proof](../science/gap.md) · Notes, section 6.2
 
 ### M09 · What travels down the path?
 
 Derive the real orthogonal evolution from the commutator. Interpret its first-to-last matrix element as a last-spin measurement.
 
-Builds on M05 · [Mode reduction](../science/modes.md) · Notes `7.1
+Builds on M05 · [Mode reduction](../science/modes.md) · Notes, section 7.1
 
 ### M10 · How can correlations certify the whole string?
 
 Evolve a two-point matrix. Trace its final paired blocks against negative modes to count the expected number of violations.
 
-Builds on M06, M09 · [Mode reduction](../science/modes.md) · Notes `7.2
+Builds on M06, M09 · [Mode reduction](../science/modes.md) · Notes, section 7.2
 
 ### M11 · Why use two error criteria?
 
 Use the endpoint to rule out success and the defect count to guarantee success. A single domain wall distinguishes the implications.
 
-Builds on M09, M10 · [Mode reduction](../science/modes.md) · Notes `7.2
+Builds on M09, M10 · [Mode reduction](../science/modes.md) · Notes, section 7.2
 
 ### M12 · Which problem is being optimized?
 
 Combine the initial state, boundary condition, mode spectrum and readout. Distinguish a continuous path from the time parametrization used to traverse it.
 
-Builds on M03, M07, M11 · [Control problem](../science/model.md) · Notes ``6–7
+Builds on M03, M07, M11 · [Control problem](../science/model.md) · Notes, sections 6–7
 
 ## The control threshold and its consequences
 
